@@ -12,7 +12,8 @@ import {
   Edit,
   Trash2,
   Eye,
-  Download
+  Download,
+  X
 } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 

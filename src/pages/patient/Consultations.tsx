@@ -140,7 +140,7 @@ const Consultations: React.FC = () => {
     );
   };
 
-  const filteredConsultations = consultations[activeTab].filter(consultation =>
+  const filteredConsultations = consultations[activeTab].filter((consultation: any) =>
     consultation.doctor.toLowerCase().includes(searchTerm.toLowerCase()) ||
     consultation.condition.toLowerCase().includes(searchTerm.toLowerCase())
   );
@@ -221,7 +221,7 @@ const Consultations: React.FC = () => {
             </p>
           </div>
         ) : (
-          filteredConsultations.map((consultation) => (
+          filteredConsultations.map((consultation: any) => (
             <div key={consultation.id} className="card">
               <div className="flex items-start space-x-4">
                 <img

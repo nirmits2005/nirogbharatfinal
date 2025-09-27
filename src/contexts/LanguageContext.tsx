@@ -80,6 +80,8 @@ export interface Translations {
   notificationSettings: string;
   paymentReports: string;
   securitySettings: string;
+  users: string;
+  adminUsers: string;
   
   // Forms
   name: string;
@@ -173,6 +175,8 @@ const translations: Record<string, Translations> = {
     notificationSettings: 'Notification Settings',
     paymentReports: 'Payment Reports',
     securitySettings: 'Security Settings',
+    users: 'Users',
+    adminUsers: 'Admin Users',
     name: 'Name',
     email: 'Email',
     phone: 'Phone',
@@ -258,6 +262,8 @@ const translations: Record<string, Translations> = {
     notificationSettings: 'सूचना सेटिंग्स',
     paymentReports: 'पेमेंट रिपोर्ट्स',
     securitySettings: 'सुरक्षा सेटिंग्स',
+    users: 'यूजर्स',
+    adminUsers: 'एडमिन यूजर्स',
     name: 'नाम',
     email: 'ईमेल',
     phone: 'फोन',

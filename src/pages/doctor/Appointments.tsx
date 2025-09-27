@@ -12,7 +12,8 @@ import {
   CheckCircle,
   XCircle,
   AlertCircle,
-  Stethoscope
+  Stethoscope,
+  FileText
 } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 
@@ -28,6 +29,7 @@ const DoctorAppointments: React.FC = () => {
         id: 1,
         patient: 'John Doe',
         avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face',
+        date: '2024-01-15',
         time: '9:00 AM',
         type: 'Video Consultation',
         status: 'confirmed',
@@ -36,11 +38,14 @@ const DoctorAppointments: React.FC = () => {
         notes: 'Blood pressure monitoring',
         age: 45,
         gender: 'Male',
+        prescription: 'Lisinopril 10mg daily',
+        followUp: 'Schedule follow-up in 2 weeks'
       },
       {
         id: 2,
         patient: 'Jane Smith',
         avatar: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face',
+        date: '2024-01-15',
         time: '10:30 AM',
         type: 'In-Person',
         status: 'confirmed',
@@ -49,11 +54,14 @@ const DoctorAppointments: React.FC = () => {
         notes: 'Annual health checkup',
         age: 32,
         gender: 'Female',
+        prescription: 'Multivitamin daily',
+        followUp: 'Next checkup in 6 months'
       },
       {
         id: 3,
         patient: 'Mike Johnson',
         avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
+        date: '2024-01-15',
         time: '2:00 PM',
         type: 'Video Consultation',
         status: 'pending',
@@ -62,6 +70,8 @@ const DoctorAppointments: React.FC = () => {
         notes: 'Initial consultation',
         age: 28,
         gender: 'Male',
+        prescription: '',
+        followUp: ''
       },
     ],
     upcoming: [

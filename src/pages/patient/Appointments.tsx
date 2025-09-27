@@ -34,6 +34,8 @@ const Appointments: React.FC = () => {
         status: 'confirmed',
         duration: '30 minutes',
         notes: 'Follow-up for blood pressure monitoring',
+        prescription: '',
+        reason: ''
       },
       {
         id: 2,
@@ -46,6 +48,8 @@ const Appointments: React.FC = () => {
         status: 'confirmed',
         duration: '45 minutes',
         notes: 'Annual health checkup',
+        prescription: '',
+        reason: ''
       },
       {
         id: 3,
@@ -58,6 +62,8 @@ const Appointments: React.FC = () => {
         status: 'pending',
         duration: '20 minutes',
         notes: 'Skin condition consultation',
+        prescription: '',
+        reason: ''
       },
     ],
     past: [
@@ -72,7 +78,8 @@ const Appointments: React.FC = () => {
         status: 'completed',
         duration: '30 minutes',
         notes: 'Blood pressure check',
-        prescription: 'Prescription #12345',
+        prescription: 'Lisinopril 10mg daily',
+        reason: ''
       },
       {
         id: 5,
